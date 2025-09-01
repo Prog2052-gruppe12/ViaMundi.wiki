@@ -1,0 +1,1 @@
+Teknologivalg her
